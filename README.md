@@ -133,7 +133,6 @@ VELOOP-User-Behavior-Engagement-Analysis/
 ├── power-bi/
 │   └── README.md                 # PBIX/dashboard files (to be added)
 └── reports/
-    ├── dataset-validation-report.md
     └── project-progress-report.md
 ```
 
